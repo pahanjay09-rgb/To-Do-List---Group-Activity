@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Todo</string>
+    <string name="screen_title">My Todos</string>
+    <string name="todo_hint">What needs to be done?</string>
+    <string name="add_todo">Add</string>
+    <string name="delete_todo">Delete %1$s</string>
+    <string name="empty_state">No todos yet. Add one above.</string>
+    <string name="todo_required">Enter a todo first</string>
+</resources>
+
