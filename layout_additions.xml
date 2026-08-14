@@ -1,0 +1,40 @@
+<!--
+  Add near the top of your existing todo list layout (above the RecyclerView),
+  e.g. inside activity_main.xml / fragment_todo_list.xml.
+  Wrap your existing root in a ConstraintLayout/LinearLayout if not already.
+-->
+
+<androidx.appcompat.widget.SearchView
+    android:id="@+id/searchViewTodos"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginTop="8dp"
+    android:iconifiedByDefault="false"
+    android:queryHint="Search todos"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent" />
+
+<!--
+  Empty state, shown/hidden in applySearch(). Place below the SearchView,
+  constrained the same way your RecyclerView currently is.
+-->
+<TextView
+    android:id="@+id/emptyStateView"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="No todos match your search"
+    android:textColor="#7a828f"
+    android:visibility="gone"
+    app:layout_constraintTop_toBottomOf="@id/searchViewTodos"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintBottom_toBottomOf="parent" />
+
+<!--
+  Your existing RecyclerView: just make sure its top constraint
+  is now @id/searchViewTodos instead of parent, e.g.:
+
+  app:layout_constraintTop_toBottomOf="@id/searchViewTodos"
+-->
